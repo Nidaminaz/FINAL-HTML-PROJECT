@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Registration Form</title>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form>
+      <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+          <tr>
+            <td><label for="FN">First Name:</label></td>
+            <td>
+              <input
+                type="text"
+                id="FN"
+                name="firstName"
+                placeholder="Eg : Nida Menaz"
+                maxlength="25"
+                required
+                autocomplete=""
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="SN">Surname:</label></td>
+            <td>
+              <input type="text" id="SN" name="surname" placeholder="Eg : N" />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="age">Age:</label></td>
+            <td>
+              <input
+                type="number"
+                id="age"
+                name="age"
+                placeholder="Eg : 25"
+                min="18"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="MN">Mobile number:</label></td>
+            <td>
+              <input
+                type="tel"
+                id="MN"
+                name="mobileNumber"
+                placeholder="Eg : 1234567890"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Email">Email:</label></td>
+            <td>
+              <input
+                type="email"
+                id="Email"
+                name="email"
+                placeholder="Eg : nida@example.com"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Password">Password:</label></td>
+            <td>
+              <input type="password" id="Password" name="password" required />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="ConfirmPassword">Confirm Password:</label></td>
+            <td>
+              <input
+                type="password"
+                id="ConfirmPassword"
+                name="confirmPassword"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="DOB">DOB:</label></td>
+            <td><input type="date" id="DOB" name="dob" required /></td>
+          </tr>
+          <tr>
+            <td><label for="">Gender:</label></td>
+            <td>
+              <input type="radio" id="male" name="gender" value="Male" />Male
+
+              <input
+                checked
+                type="radio"
+                id="female"
+                name="gender"
+                value="Female"
+              />Female
+
+              <input type="radio" id="other" name="gender" value="Other" />Other
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Country</label></td>
+            <td>
+              <select>
+                <option value="none">SELECT COUNTRY</option>
+                <option selected="IND">India</option>
+                <option value="US">USA</option>
+                <option value="UK">UK</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="pic">upload picture</label></td>
+            <td><input type="file" name="pic" id="pic" /></td>
+          </tr>
+          <tr>
+            <td><input type="reset" /></td>
+            <td><button type="submit">Submit</button></td>
+          </tr>
+          <tr>
+            <td><label for="feedback">Feedback</label></td>
+          </tr>
+        </table>
+        <textarea
+          name="feedback"
+          id="feedback"
+          style="resize: none"
+          placeholder="Write your feedback here..."
+          rows="5"
+          cols="30"
+        >
+        </textarea>
+      </fieldset>
+    </form>
+  </body>
+</html>
